@@ -8,7 +8,9 @@ export default function Home() {
         Click on the button to see users!
       </h1>
       <Link href={"/users"}>
-        
+        <Button className="bg-primary-gradient px-20 py-8 font-bold text-xl">
+          View Users
+        </Button>
       </Link>
     </main>
   );
